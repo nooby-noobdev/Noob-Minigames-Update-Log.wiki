@@ -107,6 +107,7 @@ Use **code LetsDoThis** for the **Adventure Meme - Kevin MacLeod song**! (*Code 
 **Fixed** the **8-Bit Crossbow** and **Heartbreak gears breaking** upon **unequipping** them *while* trying to **activate** them.
 **Worked** on the **Halloween event**.
 **Worked** on the **portal event**.
+*All mentions of the portal event being worked on will no longer be posted in update logs from now on as development for the portal event and Noob Minigames as a whole has been slowing down and is taking too long.*
 
 ---
 
