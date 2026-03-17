@@ -1,13 +1,5 @@
 Game link: [Noob Minigames - Roblox](https://www.roblox.com/games/6351001021/Noob-Minigames)
 
-**Noob Minigames Update Log**
-
-**2022**: https://devforum.roblox.com/t/noob-minigames-update-log-2022/2777142
-**2023**: https://devforum.roblox.com/t/noob-minigames-update-log-2023/2062452
-**2024 Part 1**: https://devforum.roblox.com/t/noob-minigames-update-log-2024-part-1/2777152
-
-Game link: [Noob Minigames - Roblox](https://www.roblox.com/games/6351001021/Noob-Minigames)
-
 <details>
 
 <summary>December</summary>
