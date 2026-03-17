@@ -205,7 +205,7 @@ The **following Particle Effects** have had the *following* **settings changed**
 
 **November 1st, 2023**
 
-**Added** the **Bold title** as a **send off** for @buzz_36 **quitting** as the **artist**.
+**Added** the **Bold title** as a **send off** for [buzz_36](https://www.roblox.com/users/423038282/profile) **quitting** as the **artist**.
 
 - **FREE (Located in the secret art cave in the lobby)**
 - **No Item Types**
@@ -380,7 +380,7 @@ Sparkle time title now has an **animation**.
 **September 15th, 2023**
 
 Added UGC items and effects into the game. (Find out how to create and submit items in our Discord.)
-**Added** the **Happy title** to the shop. (This is a *permanent* **title** and will not be removed from the **shop**.) (Title by: @MLTatum)
+**Added** the **Happy title** to the shop. (This is a *permanent* **title** and will not be removed from the **shop**.) (Title by: [MLTatum](https://www.roblox.com/users/1168767002/profile))
 
 - **460 coins**
 - **No Item Types**
@@ -838,7 +838,7 @@ The *same* **minigame** *no longer appears* **twice** in a **row** *without* a *
 
 **June 14th, 2023**
 
-**Added** the **Hero title** to the shop. (This is a *permanent* **title** and will not be removed from the **shop**.) (**Title** in *memory* of **@Erik.Cassel**)
+**Added** the **Hero title** to the shop. (This is a *permanent* **title** and will not be removed from the **shop**.) (**Title** in *memory* of **[erik.cassel](https://www.roblox.com/users/16/profile)**)
 
 - **200 coins**
 - **No Item Types**
